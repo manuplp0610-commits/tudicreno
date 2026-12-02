@@ -1,0 +1,127 @@
+/* navbar.css */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  width: 100%;
+  padding: 1rem 6%;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.2);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: none;
+  border: none;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar-logo a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.navbar-logo-logo1 {
+  display: block;
+  width: 100px;
+  height: auto;
+}
+
+.navbar-logo-logo2 {
+  display: block;
+  width: 150px;
+  max-height: 48px;
+  object-fit: contain;
+}
+
+.navbar-list ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-list a {
+  position: relative;
+  display: inline-block;
+  padding: 0.5rem 0;
+  color: #303030;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.navbar-list a:hover,
+.navbar-list a.active {
+  color: #73c54d;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.navbar-list a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background-color: #73c54d;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.navbar-list a:hover::after,
+.navbar-list a.active::after {
+  transform: scaleX(1);
+}
+
+.navbar a:focus-visible {
+  outline: 3px solid #73c54d;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Adaptation aux écrans plus petits */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 5%;
+  }
+
+  .navbar-logo-logo1 {
+    width: 42px;
+  }
+
+  .navbar-logo-logo2 {
+    width: 125px;
+  }
+
+  .navbar-list ul {
+    gap: 1.25rem;
+  }
+
+  .navbar-list a {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-list ul {
+    gap: 0.75rem;
+  }
+
+  .navbar-list a {
+    font-size: 0.875rem;
+  }
+}

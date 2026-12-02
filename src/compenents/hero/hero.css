@@ -1,0 +1,190 @@
+/* ================================
+   HERO
+================================ */
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+
+  background:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 0.95) 10%,
+      rgba(0, 0, 0, 0.85) 20%,
+      rgba(0, 0, 0, 0.65) 30%,
+      rgba(0, 0, 0, 0.35) 50%
+    ),
+    url("../../assets/bg-hero.webp");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 130px 8% 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  color: white;
+  box-sizing: border-box;
+}
+
+/* ================================
+   SURTITRE
+================================ */
+
+.hero > p:first-child {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #b7c8b8;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+/* ================================
+   TITRE PRINCIPAL
+================================ */
+
+.hero h1 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -2px;
+
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+}
+
+/* ================================
+   DESCRIPTION
+================================ */
+
+.hero > p:nth-of-type(2) {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+
+  margin-bottom: 2.5rem;
+}
+
+/* ================================
+   BOUTONS
+================================ */
+
+.hero-button {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hero-button button {
+  padding: 1rem 1.8rem;
+  border-radius: 4px;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Premier bouton */
+
+.hero-button button:first-child {
+  background-color: #73c54d;
+  color: white;
+  border: 2px solid #41824d;
+}
+
+.hero-button button:first-child:hover {
+  background-color: #506f56;
+  border-color: #506f56;
+  transform: translateY(-3px);
+}
+
+/* Deuxième bouton */
+
+.hero-button button:last-child {
+  background-color: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+}
+
+.hero-button button:last-child:hover {
+  background-color: white;
+  color: #222;
+  transform: translateY(-3px);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  @media (max-width: 768px) {
+    .hero {
+      padding: 140px 6% 60px;
+      background-position: 60% center;
+
+      background:
+        linear-gradient(
+          to right,
+          rgba(0, 0, 0, 0.95) 0%,
+          rgba(0, 0, 0, 0.85) 25%,
+          rgba(0, 0, 0, 0.65) 50%,
+          rgba(0, 0, 0, 0.25) 80%,
+          rgba(0, 0, 0, 0.1) 100%
+        ),
+        url("../../assets/bg-hero.webp");
+
+      background-size: cover;
+      background-position: 60% center;
+      background-repeat: no-repeat;
+    }
+
+    /* Le reste de ton CSS responsive ne change pas */
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 8vw, 3.8rem);
+    letter-spacing: -1px;
+  }
+
+  .hero > p:nth-of-type(2) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 100vh;
+    height: auto;
+    padding: 130px 6% 60px;
+  }
+
+  .hero > p:first-child {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    line-height: 1.15;
+  }
+
+  .hero-button {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero-button button {
+    width: 100%;
+  }
+}
