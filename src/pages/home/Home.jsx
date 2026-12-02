@@ -2,7 +2,7 @@ import Hero from "../../compenents/hero/Hero";
 import { Link } from "react-router-dom";
 import "./home.css";
 
-import bgAbout from "../../assets/bg-About.jpg";
+import bgAbout from "../../assets/bg-about.jpg";
 import bgHero from "../../assets/bg-hero.webp";
 
 import ServiceCard from "../../compenents/serviceCard/ServiceCard";
