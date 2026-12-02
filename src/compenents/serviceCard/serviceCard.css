@@ -1,0 +1,62 @@
+.service-card {
+  width: 100%;
+  max-width: 350px;
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+
+.service-card-img {
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.service-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-card-img img {
+  transform: scale(1.05);
+}
+
+/* Contenu */
+
+.service-card-content {
+  padding: 1rem;
+  background: rgb(255, 247, 232);
+}
+
+.service-card-content h3 {
+  font-size: 1.25rem;
+  color: #303030;
+}
+
+/* Bouton */
+
+.service-card-btn {
+  display: inline-block;
+  color: #73c54d;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.service-card-btn:hover {
+  color: #506f56;
+}

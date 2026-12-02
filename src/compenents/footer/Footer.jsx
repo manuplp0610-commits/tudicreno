@@ -1,3 +1,109 @@
+import "./footer.css";
+import { Link } from "react-router-dom";
+
 export default function Footer() {
-  return <div>Footer</div>;
+  return (
+    <footer className="footer">
+      <div className="footer-container">
+        {/* Présentation */}
+        <div className="footer-about">
+          <h2>Tudic Reno</h2>
+
+          <p>
+            Votre partenaire pour tous vos travaux de rénovation. Nous vous
+            accompagnons dans vos projets avec sérieux, expérience et attention
+            aux détails.
+          </p>
+
+          <p className="footer-zone">📍 Liège et province de Liège</p>
+        </div>
+
+        {/* Navigation */}
+        <div className="footer-links">
+          <h3>Navigation</h3>
+
+          <ul>
+            <li>
+              <Link to="/">Accueil</Link>
+            </li>
+            <li>
+              <Link to="/about">À propos</Link>
+            </li>
+            <li>
+              <Link to="/services">Nos services</Link>
+            </li>
+            <li>
+              <Link to="/contact">Contact</Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Services */}
+        <div className="footer-services">
+          <h3>Nos services</h3>
+
+          <ul>
+            <li>
+              <Link to="/services">Rénovation intérieure</Link>
+            </li>
+            <li>
+              <Link to="/services">Rénovation extérieure</Link>
+            </li>
+            <li>
+              <Link to="/services">Travaux de peinture</Link>
+            </li>
+            <li>
+              <Link to="/services">Aménagement</Link>
+            </li>
+            <li>
+              <Link to="/services">Autres travaux</Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Contact */}
+        <div className="footer-contact">
+          <h3>Nous contacter</h3>
+
+          <ul>
+            <li>
+              <span>Téléphone :</span>
+              <a href="tel:+324XXXXXXXX">+32 4 XX XX XX XX</a>
+            </li>
+
+            <li>
+              <span>Email :</span>
+              <a href="mailto:contact@tudicreno.be">contact@tudicreno.be</a>
+            </li>
+
+            <li>
+              <span>Adresse :</span>
+              <p>[Adresse complète]</p>
+            </li>
+
+            <li>
+              <span>Horaires :</span>
+              <p>[Jours et heures d'ouverture]</p>
+            </li>
+          </ul>
+
+          <Link to="/contact" className="footer-quote">
+            Demander un devis →
+          </Link>
+        </div>
+      </div>
+
+      {/* Bas du footer */}
+      <div className="footer-bottom">
+        <p>© {new Date().getFullYear()} Tudic Reno. Tous droits réservés.</p>
+
+        <div className="footer-legal">
+          <Link to="/mentions-legales">Mentions légales</Link>
+          <Link to="/politique-confidentialite">
+            Politique de confidentialité
+          </Link>
+        </div>
+      </div>
+    </footer>
+  );
 }

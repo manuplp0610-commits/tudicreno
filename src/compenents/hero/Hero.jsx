@@ -15,10 +15,9 @@ export default function Hero() {
         polyvalant pour donner vie a vos projets
       </p>
       <div className="hero-button">
-        <button>
-          <Link to="/services">Découvrir nos services</Link>
-        </button>
-        <button>Demander un devis</button>
+        <Link to="/services">Découvrir nos services</Link>
+
+        <Link to="/contact">Demander un devis</Link>
       </div>
     </div>
   );

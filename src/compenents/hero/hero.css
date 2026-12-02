@@ -74,7 +74,7 @@
 }
 
 /* ================================
-   BOUTONS
+   BOUTONS / LIENS
 ================================ */
 
 .hero-button {
@@ -83,12 +83,14 @@
   gap: 1rem;
 }
 
-.hero-button button {
+.hero-button a {
+  display: inline-block;
   padding: 1rem 1.8rem;
   border-radius: 4px;
 
   font-size: 0.95rem;
   font-weight: 600;
+  text-decoration: none;
 
   cursor: pointer;
   transition: all 0.3s ease;
@@ -96,13 +98,13 @@
 
 /* Premier bouton */
 
-.hero-button button:first-child {
+.hero-button a:first-child {
   background-color: #73c54d;
   color: white;
   border: 2px solid #41824d;
 }
 
-.hero-button button:first-child:hover {
+.hero-button a:first-child:hover {
   background-color: #506f56;
   border-color: #506f56;
   transform: translateY(-3px);
@@ -110,45 +112,40 @@
 
 /* Deuxième bouton */
 
-.hero-button button:last-child {
+.hero-button a:last-child {
   background-color: transparent;
   color: white;
   border: 2px solid rgba(255, 255, 255, 0.75);
 }
 
-.hero-button button:last-child:hover {
+.hero-button a:last-child:hover {
   background-color: white;
   color: #222;
   transform: translateY(-3px);
 }
 
 /* ================================
-   RESPONSIVE
+   RESPONSIVE TABLETTE
 ================================ */
 
 @media (max-width: 768px) {
-  @media (max-width: 768px) {
-    .hero {
-      padding: 140px 6% 60px;
-      background-position: 60% center;
+  .hero {
+    padding: 140px 6% 60px;
 
-      background:
-        linear-gradient(
-          to right,
-          rgba(0, 0, 0, 0.95) 0%,
-          rgba(0, 0, 0, 0.85) 25%,
-          rgba(0, 0, 0, 0.65) 50%,
-          rgba(0, 0, 0, 0.25) 80%,
-          rgba(0, 0, 0, 0.1) 100%
-        ),
-        url("../../assets/bg-hero.webp");
+    background:
+      linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.85) 25%,
+        rgba(0, 0, 0, 0.65) 50%,
+        rgba(0, 0, 0, 0.25) 80%,
+        rgba(0, 0, 0, 0.1) 100%
+      ),
+      url("../../assets/bg-hero.webp");
 
-      background-size: cover;
-      background-position: 60% center;
-      background-repeat: no-repeat;
-    }
-
-    /* Le reste de ton CSS responsive ne change pas */
+    background-size: cover;
+    background-position: 60% center;
+    background-repeat: no-repeat;
   }
 
   .hero h1 {
@@ -160,6 +157,10 @@
     font-size: 1rem;
   }
 }
+
+/* ================================
+   RESPONSIVE TÉLÉPHONE
+================================ */
 
 @media (max-width: 480px) {
   .hero {
@@ -184,7 +185,9 @@
     width: 100%;
   }
 
-  .hero-button button {
+  .hero-button a {
     width: 100%;
+    box-sizing: border-box;
+    text-align: center;
   }
 }

@@ -31,6 +31,11 @@ export default function Navbar() {
           <li>
             <NavLink to="/contact">Contact</NavLink>
           </li>
+          <li>
+            <NavLink to="/contact" className="navbar-devis">
+              Demander un devis
+            </NavLink>
+          </li>
         </ul>
       </div>
     </div>

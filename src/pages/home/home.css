@@ -1,0 +1,461 @@
+/* ================================
+   HOME
+================================ */
+
+.home {
+  background: rgb(255, 247, 232);
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ================================
+   HOME ABOUT
+================================ */
+
+.home-about {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 420px;
+  padding: 100px 3% 0;
+  box-sizing: border-box;
+}
+
+.home-about-img {
+  position: absolute;
+  top: 0;
+  right: 3%;
+  width: 65%;
+  height: 80%;
+  z-index: 1;
+  padding: 20px 0;
+}
+
+.home-about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Texte */
+
+.home-about-txt {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  padding: 40px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.home-about-txt h3 {
+  color: #73c54d;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 1rem;
+}
+
+.home-about-txt h2 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #222;
+  margin: 0 0 1.5rem;
+}
+
+.home-about-txt p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin: 0 0 2rem;
+}
+
+/* Lien En savoir plus */
+
+.home-about-txt a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #73c54d;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.home-about-txt a span {
+  transition: transform 0.3s ease;
+}
+
+.home-about-txt a:hover {
+  color: #506f56;
+}
+
+.home-about-txt a:hover span {
+  transform: translateX(5px);
+}
+
+/* ================================
+   LIGNES DE SÉPARATION
+================================ */
+
+.home-section-divider {
+  width: 100%;
+  height: 0.5px;
+  background-color: #303030;
+  margin-bottom: 35px;
+  display: none;
+}
+
+/* ================================
+   SERVICES
+================================ */
+
+.home-services {
+  width: 100%;
+  padding: 70px 3%;
+  box-sizing: border-box;
+}
+
+.home-services > h3 {
+  color: #73c54d;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 10px 3%;
+}
+
+.home-services-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.home-services-header-txt {
+  flex-shrink: 0;
+  padding: 20px;
+}
+
+.home-services-header-txt p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #303030;
+  margin: 0;
+}
+
+/* Ligne dans l'en-tête */
+
+.home-services-header-line {
+  flex: 1;
+  min-width: 30px;
+  height: 1px;
+  background-color: #303030;
+}
+
+/* Cartes */
+
+.home-services-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ================================
+   NOS RÉALISATIONS
+================================ */
+
+.home-realisation {
+  width: 100%;
+  padding: 70px 3%;
+  box-sizing: border-box;
+}
+
+.home-realisation > h3 {
+  color: #73c54d;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 10px 3%;
+}
+
+/* En-tête */
+
+.home-realisation-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.home-realisation-header .home-services-header-txt {
+  flex-shrink: 0;
+}
+
+.home-realisation-header .home-services-header-line {
+  flex: 1;
+  min-width: 30px;
+  height: 0.5px;
+}
+
+/* Bouton */
+
+.home-realisation-btn {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 0.9rem 1.5rem;
+  background-color: #73c54d;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.home-realisation-btn:hover {
+  background-color: #506f56;
+  transform: translateY(-3px);
+}
+
+/* ================================
+   GALERIE
+================================ */
+
+.home-realisation-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.realisation-item {
+  grid-column: span 3;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.realisation-item:nth-child(n + 3) {
+  grid-column: span 2;
+  height: 250px;
+}
+
+.realisation-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.realisation-item:hover img {
+  transform: scale(1.05);
+}
+
+/* ================================
+   TABLETTE
+================================ */
+
+@media (max-width: 900px) {
+  /* ABOUT */
+
+  .home-about {
+    min-height: 500px;
+    padding: 40px 5%;
+  }
+
+  .home-about-img {
+    right: 5%;
+    width: 85%;
+  }
+
+  .home-about-txt {
+    width: 65%;
+    padding: 35px;
+  }
+
+  /* SERVICES */
+
+  .home-services {
+    padding: 0 5%;
+  }
+
+  .home-services-header {
+    gap: 1rem;
+  }
+
+  .home-services-header-txt {
+    padding: 15px;
+  }
+
+  .home-services-header-txt p {
+    font-size: 1.1rem;
+  }
+
+  .home-services-cards {
+    gap: 1.5rem;
+  }
+
+  /* RÉALISATIONS */
+
+  .home-realisation {
+    padding: 60px 5%;
+  }
+
+  .home-realisation-header {
+    gap: 1rem;
+  }
+
+  .home-realisation-header .home-services-header-txt {
+    padding: 15px;
+  }
+
+  .home-realisation-header .home-services-header-txt p {
+    font-size: 1.1rem;
+  }
+
+  .home-realisation-btn {
+    padding: 0.8rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  /* Galerie */
+
+  .home-realisation-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .realisation-item,
+  .realisation-item:nth-child(n + 3) {
+    grid-column: span 1;
+    height: 250px;
+  }
+
+  .realisation-item:last-child {
+    grid-column: span 2;
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  /* ABOUT */
+
+  .home-about {
+    min-height: 550px;
+    padding: 30px 5%;
+  }
+
+  .home-about-img {
+    right: 0;
+    width: 100%;
+  }
+
+  .home-about-txt {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .home-about-txt h2 {
+    font-size: 2rem;
+  }
+
+  .home-about-txt p {
+    font-size: 0.9rem;
+  }
+
+  /* LIGNES AU-DESSUS DES TITRES */
+
+  .home-section-divider {
+    display: block;
+    margin-bottom: 25px;
+  }
+
+  /* SERVICES */
+
+  .home-services {
+    padding: 0px 6%;
+  }
+
+  .home-services-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-bottom: 2rem;
+  }
+
+  .home-services-header-txt {
+    padding: 10px 0 20px;
+  }
+
+  /* On masque la ligne dans l'en-tête */
+
+  .home-services-header .home-services-header-line {
+    display: none;
+  }
+
+  .home-services-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  /* RÉALISATIONS */
+
+  .home-realisation {
+    padding: 50px 6%;
+  }
+
+  .home-realisation-header {
+    flex-wrap: wrap;
+    gap: 0;
+    margin-bottom: 2rem;
+  }
+
+  .home-realisation-header .home-services-header-txt {
+    width: 100%;
+    padding: 10px 0 20px;
+  }
+
+  /* On masque la ligne dans l'en-tête */
+
+  .home-realisation-header .home-services-header-line {
+    display: none;
+  }
+
+  .home-realisation-btn {
+    margin-top: 1rem;
+  }
+
+  /* Galerie */
+
+  .home-realisation-gallery {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .realisation-item,
+  .realisation-item:nth-child(n + 3),
+  .realisation-item:last-child {
+    grid-column: span 1;
+    height: 230px;
+  }
+}
