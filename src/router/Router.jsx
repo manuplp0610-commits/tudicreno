@@ -7,7 +7,7 @@ import Services from "../pages/services/Services";
 import Contact from "../pages/contact/Contact";
 import Realisations from "../pages/realisations/Realisations";
 import Devis from "../pages/devis/Devis";
-import NoFound from "../pages/noFound/NoFound";
+import NotFound from "../pages/notFound/NotFound";
 
 const router = createBrowserRouter(
   [
@@ -18,10 +18,9 @@ const router = createBrowserRouter(
           path: "/",
           element: <Home />,
         },
-
         {
           path: "*",
-          element: <NoFound />,
+          element: <NotFound />,
         },
       ],
     },

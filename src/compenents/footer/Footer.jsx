@@ -7,7 +7,6 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-        {/* Présentation */}
         <div className="footer-about">
           <div className="footer-about-logo">
             <img className="footer-about-logo1" src={logo1} alt="" />
@@ -23,7 +22,6 @@ export default function Footer() {
           <p className="footer-zone">📍 Liège et province de Liège</p>
         </div>
 
-        {/* Navigation */}
         <div className="footer-links">
           <h3>Navigation</h3>
 
@@ -43,7 +41,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Services */}
         <div className="footer-services">
           <h3>Nos services</h3>
 
@@ -66,7 +63,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Contact */}
         <div id="contact" className="footer-contact">
           <h3>Nous contacter</h3>
 
@@ -93,11 +89,10 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bas du footer */}
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Tudic Reno. Tous droits réservés. Site
-          web créé par <span>Neboria Development</span>
+          © 2026 Tudicreno. Tous droits réservés. Site web créé par{" "}
+          <a href="#">Neboria Development</a>
         </p>
 
         <div className="footer-legal">
