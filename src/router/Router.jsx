@@ -18,6 +18,15 @@ const router = createBrowserRouter(
           path: "/",
           element: <Home />,
         },
+
+        {
+          path: "/contact",
+          element: <Contact />,
+        },
+        {
+          path: "/devis",
+          element: <Devis />,
+        },
         {
           path: "*",
           element: <NotFound />,

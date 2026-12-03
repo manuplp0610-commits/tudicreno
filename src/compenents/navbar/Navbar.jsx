@@ -79,7 +79,7 @@ export default function Navbar() {
               A Propos
             </NavLink>
           </li>
-          <li>
+          <li className="navbar-list-btn-contact">
             <a href="#contact">Contact</a>
           </li>
           <li>

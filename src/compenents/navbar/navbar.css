@@ -61,7 +61,6 @@
   transition: color 180ms ease;
 }
 
-.navbar-list a:hover,
 .navbar-list a.active {
   color: var(--primary-color);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
@@ -80,7 +79,6 @@
   transition: transform 180ms ease;
 }
 
-.navbar-list a:hover::after,
 .navbar-list a.active::after {
   transform: scaleX(1);
 }
@@ -169,5 +167,22 @@
   .navbar-list .navbar-devis {
     padding: 0.4rem 0.8rem;
     font-size: 0.75rem;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .navbar-list a:not(.navbar-devis):hover {
+    color: var(--primary-color);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  }
+
+  .navbar-list a:not(.navbar-devis):hover::after {
+    transform: scaleX(1);
+  }
+
+  .navbar-list .navbar-devis:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    text-shadow: none;
+    transform: translateY(-2px);
   }
 }
