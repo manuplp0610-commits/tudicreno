@@ -5,7 +5,7 @@ import logo2 from "/logo2Large.png";
 
 export default function Footer() {
   return (
-    <footer className="footer">
+    <footer id="footer" className="footer">
       <div className="footer-container">
         {/* Présentation */}
         <div className="footer-about">

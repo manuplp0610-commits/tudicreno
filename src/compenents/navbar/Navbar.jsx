@@ -23,13 +23,16 @@ export default function Navbar() {
             <NavLink to="/">Accueil</NavLink>
           </li>
           <li>
-            <NavLink to="/about">A Propos</NavLink>
-          </li>
-          <li>
             <NavLink to="/services">Services</NavLink>
           </li>
           <li>
-            <NavLink to="/contact">Contact</NavLink>
+            <NavLink to="/realisations">Réalisations</NavLink>
+          </li>
+          <li>
+            <NavLink to="/about">A Propos</NavLink>
+          </li>
+          <li>
+            <a href="#footer">Contact</a>
           </li>
           <li>
             <NavLink to="/devis" className="navbar-devis">

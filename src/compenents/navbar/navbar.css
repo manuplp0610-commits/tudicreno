@@ -115,7 +115,7 @@
   outline-offset: 4px;
   border-radius: 2px;
 }
-@media (max-width: 1000px) {
+@media (max-width: 1130px) {
   .navbar {
     flex-direction: column;
     gap: 0.6rem;
@@ -123,7 +123,7 @@
   }
 }
 /* Adaptation aux écrans plus petits */
-@media (max-width: 650px) {
+@media (max-width: 760px) {
   .navbar-logo-logo1 {
     width: 42px;
   }
