@@ -51,7 +51,7 @@
 }
 
 .home-about-txt h3 {
-  color: #73c54d;
+  color: var(--primary-color);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 3px;
@@ -80,7 +80,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  color: #73c54d;
+  color: var(--primary-color);
   text-decoration: none;
   font-weight: 600;
   transition: color 0.3s ease;
@@ -91,7 +91,7 @@
 }
 
 .home-about-txt a:hover {
-  color: #506f56;
+  color: var(--secondary-color);
 }
 
 .home-about-txt a:hover span {
@@ -121,7 +121,7 @@
 }
 
 .home-services > h3 {
-  color: #73c54d;
+  color: var(--primary-color);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 3px;
@@ -177,12 +177,12 @@
 
 .home-realisation {
   width: 100%;
-  padding: 70px 3%;
+  padding: 0px 3% 70px;
   box-sizing: border-box;
 }
 
 .home-realisation > h3 {
-  color: #73c54d;
+  color: var(--primary-color);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 3px;
@@ -216,7 +216,7 @@
   display: inline-block;
   flex-shrink: 0;
   padding: 0.9rem 1.5rem;
-  background-color: #73c54d;
+  background-color: var(--primary-color);
   color: white;
   border-radius: 4px;
   font-size: 0.95rem;
@@ -229,7 +229,7 @@
 }
 
 .home-realisation-btn:hover {
-  background-color: #506f56;
+  background-color: var(--secondary-color);
   transform: translateY(-3px);
 }
 

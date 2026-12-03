@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="hero-button">
         <Link to="/services">Découvrir nos services</Link>
 
-        <Link to="/contact">Demander un devis</Link>
+        <Link to="/devis">Demander un devis</Link>
       </div>
     </div>
   );

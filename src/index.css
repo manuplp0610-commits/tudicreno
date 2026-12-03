@@ -81,3 +81,25 @@ table {
   border-collapse: collapse;
   border-spacing: 0;
 }
+/* =================================
+   ROOT
+================================= */
+:root {
+  --primary-color: #80bc42;
+  --secondary-color: #506f56;
+
+  --font-title: "DM Serif Display", serif;
+  --font-text: "Manrope", sans-serif;
+}
+body {
+  font-family: var(--font-text);
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-title);
+  font-weight: 400;
+}

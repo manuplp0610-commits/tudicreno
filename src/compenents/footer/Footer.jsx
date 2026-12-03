@@ -1,5 +1,7 @@
 import "./footer.css";
 import { Link } from "react-router-dom";
+import logo1 from "/logo1Small.png";
+import logo2 from "/logo2Large.png";
 
 export default function Footer() {
   return (
@@ -7,7 +9,10 @@ export default function Footer() {
       <div className="footer-container">
         {/* Présentation */}
         <div className="footer-about">
-          <h2>Tudic Reno</h2>
+          <div className="footer-about-logo">
+            <img className="footer-about-logo1" src={logo1} alt="" />
+            <img className="footer-about-logo2" src={logo2} alt="" />
+          </div>
 
           <p>
             Votre partenaire pour tous vos travaux de rénovation. Nous vous
@@ -68,26 +73,21 @@ export default function Footer() {
           <ul>
             <li>
               <span>Téléphone :</span>
-              <a href="tel:+324XXXXXXXX">+32 4 XX XX XX XX</a>
+              <a href="tel:+324XXXXXXXX">+32 477 93 74 09</a>
             </li>
 
             <li>
               <span>Email :</span>
-              <a href="mailto:contact@tudicreno.be">contact@tudicreno.be</a>
-            </li>
-
-            <li>
-              <span>Adresse :</span>
-              <p>[Adresse complète]</p>
+              <a href="mailto:contact@tudicreno.be">stefanotudico@gmail.com</a>
             </li>
 
             <li>
               <span>Horaires :</span>
-              <p>[Jours et heures d'ouverture]</p>
+              <p>Lundi - Vendredi : 8h - 18h</p>
             </li>
           </ul>
 
-          <Link to="/contact" className="footer-quote">
+          <Link to="/devis" className="footer-quote">
             Demander un devis →
           </Link>
         </div>
@@ -95,7 +95,10 @@ export default function Footer() {
 
       {/* Bas du footer */}
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} Tudic Reno. Tous droits réservés.</p>
+        <p>
+          © {new Date().getFullYear()} Tudic Reno. Tous droits réservés. Site
+          web créé par <span>Neboria Development</span>
+        </p>
 
         <div className="footer-legal">
           <Link to="/mentions-legales">Mentions légales</Link>

@@ -51,12 +51,12 @@
 
 .service-card-btn {
   display: inline-block;
-  color: #73c54d;
+  color: var(--primary-color);
   font-weight: 600;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .service-card-btn:hover {
-  color: #506f56;
+  color: var(--secondary-color);
 }

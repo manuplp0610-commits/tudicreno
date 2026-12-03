@@ -23,12 +23,6 @@
 
 /* Titres */
 
-.footer h2 {
-  font-size: 1.8rem;
-  color: #73c54d;
-  margin-bottom: 1.5rem;
-}
-
 .footer h3 {
   font-size: 1.1rem;
   margin-bottom: 1.5rem;
@@ -36,7 +30,21 @@
 }
 
 /* Présentation */
-
+.footer-about-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  margin: 0 auto 10px;
+}
+.footer-about-logo1,
+.footer-about-logo2 {
+  width: 110px;
+}
 .footer-about p {
   font-size: 0.95rem;
   line-height: 1.8;
@@ -67,7 +75,7 @@
 }
 
 .footer a:hover {
-  color: #73c54d;
+  color: #80bc42;
 }
 
 /* Contact */
@@ -96,7 +104,7 @@
   display: inline-block;
   margin-top: 1rem;
   padding: 0.8rem 1.3rem;
-  background-color: #73c54d;
+  background-color: #80bc42;
   color: white !important;
   border-radius: 4px;
   font-weight: 600;

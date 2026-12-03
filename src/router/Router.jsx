@@ -5,6 +5,7 @@ import Home from "../pages/home/Home";
 import About from "../pages/about/About";
 import Services from "../pages/services/Services";
 import Contact from "../pages/contact/Contact";
+import Devis from "../pages/devis/Devis";
 import NoFound from "../pages/noFound/NoFound";
 
 const router = createBrowserRouter(
@@ -27,6 +28,10 @@ const router = createBrowserRouter(
         {
           path: "/contact",
           element: <Contact />,
+        },
+        {
+          path: "/devis",
+          element: <Devis />,
         },
         {
           path: "*",

@@ -63,7 +63,7 @@
 
 .navbar-list a:hover,
 .navbar-list a.active {
-  color: #73c54d;
+  color: var(--primary-color);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
@@ -73,7 +73,7 @@
   bottom: 0;
   left: 0;
   height: 2px;
-  background-color: #73c54d;
+  background-color: var(--primary-color);
   content: "";
   transform: scaleX(0);
   transform-origin: left;
@@ -89,7 +89,7 @@
 .navbar-list .navbar-devis {
   display: inline-block;
   padding: 0.8rem 1.4rem;
-  background-color: #506f56;
+  background-color: var(--primary-color);
   color: white;
   border-radius: 4px;
   font-weight: 600;
@@ -100,7 +100,7 @@
 }
 
 .navbar-list .navbar-devis:hover {
-  background-color: #506f56;
+  background-color: var(--secondary-color);
   color: white;
   text-shadow: none;
   transform: translateY(-2px);
@@ -111,7 +111,7 @@
 }
 
 .navbar a:focus-visible {
-  outline: 3px solid #73c54d;
+  outline: 3px solid var(--primary-color);
   outline-offset: 4px;
   border-radius: 2px;
 }

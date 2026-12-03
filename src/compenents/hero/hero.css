@@ -99,14 +99,13 @@
 /* Premier bouton */
 
 .hero-button a:first-child {
-  background-color: #73c54d;
+  background-color: var(--primary-color);
   color: white;
-  border: 2px solid #41824d;
 }
 
 .hero-button a:first-child:hover {
-  background-color: #506f56;
-  border-color: #506f56;
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
   transform: translateY(-3px);
 }
 
