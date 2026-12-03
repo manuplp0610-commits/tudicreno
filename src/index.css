@@ -90,10 +90,13 @@ table {
 
   --font-title: "DM Serif Display", serif;
   --font-text: "Manrope", sans-serif;
+
+  --bg-general: rgb(255, 247, 232);
 }
 body {
   font-family: var(--font-text);
   font-weight: 400;
+  background: var(--bg-general);
 }
 
 h1,

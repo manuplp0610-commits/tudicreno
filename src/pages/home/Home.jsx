@@ -2,14 +2,14 @@ import Hero from "../../compenents/hero/Hero";
 import { Link } from "react-router-dom";
 import "./home.css";
 
-import bgAbout from "../../assets/bg-about.jpg";
-import bgHero from "../../assets/bg-hero.webp";
+import bgAbout from "../../assets/bg-about.jpeg";
+import bgHero from "../../assets/bg-hero.png";
 
 import ServiceCard from "../../compenents/serviceCard/ServiceCard";
 
-import imgRenoInt from "../../assets/bg-section-renov-int.webp";
-import imgRenoExt from "../../assets/bg-section-renov-ext.jfif";
-import imgRenoOther from "../../assets/bg-section-other.jfif";
+import imgRenoInt from "../../assets/bg-section-renov-int.png";
+import imgRenoExt from "../../assets/bg-section-renov-ext.jpeg";
+import imgRenoOther from "../../assets/bg-section-other.png";
 
 export default function Home() {
   return (

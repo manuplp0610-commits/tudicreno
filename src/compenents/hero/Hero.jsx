@@ -8,7 +8,7 @@ export default function Hero() {
       <h1>
         Vos projets de <br />
         renovation, entre de <br />
-        bonnes mais.
+        bonnes mains.
       </h1>
       <p>
         Des travaux soignés et un savoir-faire <br />

@@ -1,0 +1,310 @@
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  color: #292f29;
+  padding-top: 100px;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  font-family: var(--font-title);
+  font-weight: 400;
+}
+
+.about-page p,
+.about-page a,
+.about-page span {
+  font-family: var(--font-text);
+}
+
+/* HERO */
+
+.about-hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background-color: #f5f7f4;
+}
+
+.about-hero-content {
+  padding: 80px 10%;
+}
+
+.about-hero h1 {
+  font-size: clamp(2.8rem, 5vw, 4.3rem);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.about-hero h1 span,
+.about-intro-content h2 span,
+.about-philosophy-header h2 span,
+.about-expertise-content h2 span,
+.about-cta h2 span {
+  color: var(--primary-color);
+}
+
+.about-hero-content p {
+  max-width: 500px;
+  color: #737b73;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.about-hero-image {
+  height: 100%;
+  min-height: 570px;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INTRODUCTION */
+
+.about-introduction {
+  max-width: 1250px;
+  margin: auto;
+  padding: 120px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 90px;
+}
+
+.about-intro-image {
+  height: 500px;
+}
+
+.about-intro-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-intro-content h2 {
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+.about-intro-content p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* PHILOSOPHIE */
+
+.about-philosophy {
+  padding: 110px 8%;
+  background-color: #f5f7f4;
+}
+
+.about-philosophy-header {
+  max-width: 750px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+.about-philosophy-header h2 {
+  font-size: clamp(2.3rem, 4vw, 3.3rem);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-philosophy-header p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1250px;
+  margin: auto;
+  border-top: 1px solid #dfe6df;
+  border-left: 1px solid #dfe6df;
+}
+
+.about-value {
+  padding: 35px 25px;
+  border-right: 1px solid #dfe6df;
+  border-bottom: 1px solid #dfe6df;
+  transition: background-color 0.3s ease;
+}
+
+.about-value:hover {
+  background-color: #ffffff;
+}
+
+.about-value > span {
+  color: var(--primary-color);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.about-value h3 {
+  font-size: 1.5rem;
+  margin: 25px 0 15px;
+}
+
+.about-value p {
+  color: #7a827a;
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+
+/* EXPERTISE */
+
+.about-expertise {
+  max-width: 1250px;
+  margin: auto;
+  padding: 120px 40px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 90px;
+}
+
+.about-expertise-content h2 {
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.about-expertise-content p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.about-expertise-content .text-link {
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 15px;
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.about-expertise-image {
+  height: 480px;
+}
+
+.about-expertise-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CTA */
+
+.about-cta {
+  padding: 110px 20px;
+  text-align: center;
+  background-color: #f5f7f4;
+}
+
+.about-cta h2 {
+  max-width: 750px;
+  margin: 0 auto 20px;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.about-cta p {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 950px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-content {
+    padding: 75px 8%;
+  }
+
+  .about-hero-image {
+    min-height: 400px;
+  }
+
+  .about-introduction {
+    gap: 45px;
+  }
+
+  .about-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-expertise {
+    gap: 45px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .about-hero-content {
+    padding: 65px 25px;
+  }
+
+  .about-hero-image {
+    min-height: 300px;
+  }
+
+  .about-introduction {
+    grid-template-columns: 1fr;
+    padding: 75px 20px;
+    gap: 40px;
+  }
+
+  .about-intro-image {
+    height: 330px;
+  }
+
+  .about-philosophy {
+    padding: 75px 20px;
+  }
+
+  .about-philosophy-header {
+    margin-bottom: 45px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+
+  .about-value {
+    padding: 30px 25px;
+  }
+
+  .about-expertise {
+    grid-template-columns: 1fr;
+    padding: 75px 20px;
+    gap: 40px;
+  }
+
+  .about-expertise-image {
+    height: 330px;
+  }
+
+  .about-cta {
+    padding: 75px 25px;
+  }
+}

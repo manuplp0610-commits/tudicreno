@@ -1,0 +1,467 @@
+.services-page {
+  width: 100%;
+  overflow: hidden;
+  color: #292f29;
+}
+
+.services-page h1,
+.services-page h2,
+.services-page h3 {
+  font-family: var(--font-title);
+  font-weight: 400;
+}
+
+.services-page p,
+.services-page a,
+.services-page span {
+  font-family: var(--font-text);
+}
+
+/* HERO */
+
+.services-hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background-color: #f5f7f4;
+}
+
+.services-hero-content {
+  padding: 120px 10%;
+}
+
+.services-eyebrow {
+  display: block;
+  color: var(--primary-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.services-hero h1 {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.services-hero h1 span,
+.section-intro h2 span,
+.renovation-details h3 span,
+.additional-content h2 span,
+.services-cta h2 span {
+  color: var(--primary-color);
+}
+
+.services-hero-content p {
+  max-width: 500px;
+  color: #737b73;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.services-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 25px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.services-button:hover {
+  background-color: #506f56;
+}
+
+.services-button span {
+  font-size: 1.2rem;
+}
+
+.services-hero-image {
+  height: 100%;
+  min-height: 570px;
+}
+
+.services-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INTRODUCTIONS */
+
+.section-intro {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.section-intro h2 {
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.section-intro p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+/* RENOVATION COMPLETE */
+
+.complete-renovation {
+  padding: 110px 8%;
+}
+
+.renovation-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.renovation-image {
+  height: 470px;
+}
+
+.renovation-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.renovation-details h3 {
+  font-size: 2.1rem;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.renovation-details p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.renovation-details ul {
+  padding: 0;
+  list-style: none;
+  margin-bottom: 35px;
+}
+
+.renovation-details li {
+  font-family: var(--font-text);
+  font-size: 0.85rem;
+  padding: 13px 0;
+  border-bottom: 1px solid #e8ece8;
+}
+
+.renovation-details li::before {
+  content: "✓";
+  color: var(--primary-color);
+  margin-right: 12px;
+  font-weight: 700;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+  color: var(--primary-color);
+  font-family: var(--font-text);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* RENOVATION INTERIEURE / EXTERIEURE */
+
+.renovation-types {
+  padding: 110px 8%;
+  background-color: #f6f8f5;
+}
+
+.renovation-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.renovation-card {
+  background-color: #ffffff;
+}
+
+.renovation-card-image {
+  height: 300px;
+  overflow: hidden;
+}
+
+.renovation-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.renovation-card:hover img {
+  transform: scale(1.04);
+}
+
+.renovation-card-content {
+  padding: 35px;
+}
+
+.renovation-card-content > span {
+  color: var(--primary-color);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.renovation-card-content h3 {
+  font-size: 1.8rem;
+  margin: 15px 0;
+}
+
+.renovation-card-content p {
+  color: #7a827a;
+  font-size: 0.85rem;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.renovation-card-content a {
+  color: var(--primary-color);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* EXPERTISE */
+
+.expertise-section {
+  padding: 110px 8%;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1200px;
+  margin: auto;
+  border-top: 1px solid #e7ebe7;
+  border-left: 1px solid #e7ebe7;
+}
+
+.expertise-item {
+  padding: 35px 30px;
+  border-right: 1px solid #e7ebe7;
+  border-bottom: 1px solid #e7ebe7;
+  transition: background-color 0.3s ease;
+}
+
+.expertise-item:hover {
+  background-color: #f6f8f5;
+}
+
+.expertise-item > span {
+  color: var(--primary-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.expertise-item h3 {
+  font-size: 1.45rem;
+  margin: 20px 0 12px;
+}
+
+.expertise-item p {
+  color: #858d85;
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+/* SERVICES COMPLEMENTAIRES */
+
+.additional-services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #f5f7f4;
+}
+
+.additional-content {
+  padding: 90px 12%;
+}
+
+.additional-content h2 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.additional-content > p {
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-bottom: 40px;
+}
+
+.additional-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.additional-list > div {
+  display: flex;
+  gap: 20px;
+}
+
+.additional-list > div > span {
+  color: var(--primary-color);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.additional-list h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.additional-list p {
+  color: #7a827a;
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+.additional-image {
+  min-height: 550px;
+}
+
+.additional-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CTA */
+
+.services-cta {
+  padding: 110px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.services-cta h2 {
+  max-width: 750px;
+  margin: 0 auto 20px;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.services-cta p {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  color: #7a827a;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+  .services-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .services-hero-content {
+    padding: 75px 8%;
+  }
+
+  .services-hero-image {
+    min-height: 400px;
+  }
+
+  .renovation-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .additional-services {
+    grid-template-columns: 1fr;
+  }
+
+  .additional-image {
+    min-height: 400px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .complete-renovation,
+  .renovation-types,
+  .expertise-section {
+    padding: 75px 20px;
+  }
+
+  .services-hero-content {
+    padding: 65px 25px;
+  }
+
+  .services-hero-image {
+    min-height: 300px;
+  }
+
+  .section-intro {
+    margin-bottom: 45px;
+  }
+
+  .renovation-image {
+    height: 300px;
+  }
+
+  .renovation-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .renovation-card-image {
+    height: 240px;
+  }
+
+  .renovation-card-content {
+    padding: 25px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-item {
+    padding: 28px 22px;
+  }
+
+  .additional-content {
+    padding: 70px 25px;
+  }
+
+  .additional-image {
+    min-height: 300px;
+  }
+
+  .services-cta {
+    padding: 75px 25px;
+  }
+}
