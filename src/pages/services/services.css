@@ -63,21 +63,23 @@
 }
 
 .services-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 25px;
-  padding: 16px 25px;
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
   background-color: var(--primary-color);
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 700;
-  transition: background-color 0.3s ease;
+  color: white;
   border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
 }
 
 .services-button:hover {
-  background-color: #506f56;
+  background-color: var(--secondary-color);
+  color: white;
+  text-shadow: none;
+  transform: translateY(-2px);
 }
 
 .services-button span {
@@ -132,6 +134,10 @@
 
 .renovation-image {
   height: 470px;
+  background: url(../../assets/img-renov-all.png);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 .renovation-image img {
@@ -183,7 +189,11 @@
   font-weight: 700;
   text-decoration: none;
 }
-
+.text-link:hover {
+  color: var(--secondary-color);
+  text-shadow: none;
+  transform: translateY(-2px);
+}
 /* RENOVATION INTERIEURE / EXTERIEURE */
 
 .renovation-types {
@@ -380,13 +390,13 @@
 
 /* RESPONSIVE */
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 1130px) {
   .services-hero {
     grid-template-columns: 1fr;
   }
 
   .services-hero-content {
-    padding: 75px 8%;
+    padding: 120px 8%;
   }
 
   .services-hero-image {
@@ -419,7 +429,7 @@
   }
 
   .services-hero-content {
-    padding: 65px 25px;
+    padding: 150px 25px;
   }
 
   .services-hero-image {

@@ -50,9 +50,7 @@ export default function Services() {
         </div>
 
         <div className="renovation-content">
-          <div className="renovation-image">
-            <img src={imgRenoAll} alt="Projet de rénovation complète" />
-          </div>
+          <div className="renovation-image"></div>
 
           <div className="renovation-details">
             <h3>Un seul interlocuteur pour votre projet.</h3>
@@ -106,7 +104,9 @@ export default function Services() {
                 votre intérieur grâce à des travaux réalisés selon vos envies.
               </p>
 
-              <Link to="/realisations">Découvrir nos rálisations →</Link>
+              <Link className="text-link" to="/realisations">
+                Découvrir nos rálisations →
+              </Link>
             </div>
           </article>
 
@@ -124,7 +124,9 @@ export default function Services() {
                 habitation grâce à nos travaux de rénovation extérieure.
               </p>
 
-              <Link to="/realisations">Découvrir nos rálisations →</Link>
+              <Link className="text-link" to="/realisations">
+                Découvrir nos rálisations →
+              </Link>
             </div>
           </article>
         </div>

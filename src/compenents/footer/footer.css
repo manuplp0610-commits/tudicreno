@@ -121,7 +121,15 @@
 .footer-quote:hover {
   background-color: #506f56;
 }
-
+.footer-partners-title {
+  cursor: pointer;
+}
+.footer-partners-title:hover {
+  color: var(--primary-color);
+}
+.footer-partners ul {
+  position: absolute;
+}
 /* ================================
    BAS DU FOOTER
 ================================ */

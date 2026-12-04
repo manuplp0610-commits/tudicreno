@@ -2,8 +2,10 @@ import "./footer.css";
 import { Link } from "react-router-dom";
 import logo1 from "/logo1Small.png";
 import logo2 from "/logo2Large.png";
+import { useState } from "react";
 
 export default function Footer() {
+  const [toggleRecommandation, setToggleRecommandation] = useState(false);
   return (
     <footer className="footer">
       <div className="footer-container">
@@ -19,14 +21,22 @@ export default function Footer() {
             aux détails.
           </p>
           <div className="footer-partners">
-            <h3>Nos recommandations</h3>
-            <ul>
-              <li>
-                <a target="blank" href="https://www.motcha-barista.be/">
-                  Motcha-Barista
-                </a>
-              </li>
-            </ul>
+            <h3
+              className="footer-partners-title"
+              onClick={() => setToggleRecommandation(!toggleRecommandation)}
+            >
+              Nos recommandations{" "}
+              <span>{toggleRecommandation ? "↑" : "↓"}</span>
+            </h3>
+            {toggleRecommandation && (
+              <ul>
+                <li>
+                  <a target="blank" href="https://www.motcha-barista.be/">
+                    - Motcha-Barista
+                  </a>
+                </li>
+              </ul>
+            )}
           </div>
         </div>
 
