@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
 import "./services.css";
 import imgRenoInt from "../../assets/bg-section-renov-int.png";
+import imgRenoOther from "../../assets/bg-section-other.png";
+import imgRenoExt from "../../assets/bg-section-renov-ext.jpeg";
+import imgRenoAll from "../../assets/img-renov-all.png";
 
 export default function Services() {
   return (
@@ -48,10 +51,7 @@ export default function Services() {
 
         <div className="renovation-content">
           <div className="renovation-image">
-            <img
-              src="/images/renovation-complete.jpg"
-              alt="Projet de rénovation complète"
-            />
+            <img src={imgRenoAll} alt="Projet de rénovation complète" />
           </div>
 
           <div className="renovation-details">
@@ -94,10 +94,7 @@ export default function Services() {
         <div className="renovation-cards">
           <article className="renovation-card">
             <div className="renovation-card-image">
-              <img
-                src="/images/renovation-interieure.jpg"
-                alt="Rénovation intérieure"
-              />
+              <img src={imgRenoInt} alt="Rénovation intérieure" />
             </div>
 
             <div className="renovation-card-content">
@@ -115,10 +112,7 @@ export default function Services() {
 
           <article className="renovation-card">
             <div className="renovation-card-image">
-              <img
-                src="/images/renovation-exterieure.jpg"
-                alt="Rénovation extérieure"
-              />
+              <img src={imgRenoExt} alt="Rénovation extérieure" />
             </div>
 
             <div className="renovation-card-content">
@@ -258,10 +252,7 @@ export default function Services() {
         </div>
 
         <div className="additional-image">
-          <img
-            src="/images/transport-remorque.jpg"
-            alt="Transport de matériel et remorque"
-          />
+          <img src={imgRenoOther} alt="Transport de matériel et remorque" />
         </div>
       </section>
 

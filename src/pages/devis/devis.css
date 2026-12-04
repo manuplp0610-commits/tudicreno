@@ -159,7 +159,15 @@
   align-items: center;
   gap: 18px;
 }
-
+.valid-form {
+  font-size: 13px;
+  display: flex;
+  justify-content: center;
+}
+#valid-form-input {
+  margin-right: 5px;
+  cursor: pointer;
+}
 .quote-submit p {
   align-self: flex-start;
   color: #858d85;
@@ -178,7 +186,7 @@
   background-color: var(--primary-color);
   color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: 20px;
   font-family: var(--font-text);
   font-size: 0.9rem;
   font-weight: 700;

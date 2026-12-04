@@ -15,7 +15,6 @@ export default function Devis() {
 
       <section className="quote-container">
         <form className="quote-form">
-          {/* INFORMATIONS PERSONNELLES */}
           <div className="form-section">
             <div className="form-section-title">
               <span className="section-number">01</span>
@@ -55,8 +54,6 @@ export default function Devis() {
               </div>
             </div>
           </div>
-
-          {/* INFORMATIONS SUR LE PROJET */}
           <div className="form-section">
             <div className="form-section-title">
               <span className="section-number">02</span>
@@ -104,8 +101,6 @@ export default function Devis() {
               </div>
             </div>
           </div>
-
-          {/* BUDGET ET DÉLAIS */}
           <div className="form-section">
             <div className="form-section-title">
               <span className="section-number">03</span>
@@ -146,8 +141,6 @@ export default function Devis() {
               </div>
             </div>
           </div>
-
-          {/* INFORMATIONS COMPLEMENTAIRES */}
           <div className="form-section">
             <div className="form-section-title">
               <span className="section-number">04</span>
@@ -166,8 +159,6 @@ export default function Devis() {
               ></textarea>
             </div>
           </div>
-
-          {/* ENVOI */}
           <div className="quote-submit">
             <p>* Les champs marqués d'un astérisque sont obligatoires.</p>
 
@@ -175,6 +166,13 @@ export default function Devis() {
               Envoyer ma demande
               <span>→</span>
             </button>
+            <div className="valid-form">
+              <input id="valid-form-input" type="checkbox" />
+              <label htmlFor="valid-form-input">
+                J’accepte que mes données soient utilisées afin de répondre à ma
+                demande.
+              </label>
+            </div>
 
             <small>
               Votre demande sera transmise directement à notre équipe.

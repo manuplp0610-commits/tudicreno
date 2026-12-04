@@ -18,8 +18,16 @@ export default function Footer() {
             accompagnons dans vos projets avec sérieux, expérience et attention
             aux détails.
           </p>
-
-          <p className="footer-zone">📍 Liège et province de Liège</p>
+          <div className="footer-partners">
+            <h3>Nos recommandations</h3>
+            <ul>
+              <li>
+                <a target="blank" href="https://www.motcha-barista.be/">
+                  Motcha-Barista
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
 
         <div className="footer-links">
@@ -30,13 +38,17 @@ export default function Footer() {
               <Link to="/">Accueil</Link>
             </li>
             <li>
+              <Link to="/services">Services</Link>
+            </li>
+            <li>
+              <Link to="/realisations">Ralissations</Link>
+            </li>
+            <li>
               <Link to="/about">À propos</Link>
             </li>
+
             <li>
-              <Link to="/services">Nos services</Link>
-            </li>
-            <li>
-              <Link to="/contact">Contact</Link>
+              <Link to="/devis">Devis</Link>
             </li>
           </ul>
         </div>
@@ -81,8 +93,11 @@ export default function Footer() {
               <span>Horaires :</span>
               <p>Lundi - Vendredi : 8h - 18h</p>
             </li>
+            <li>
+              <span>Localisation :</span>
+              <p>Liège et province de Liège</p>
+            </li>
           </ul>
-
           <Link to="/devis" className="footer-quote">
             Demander un devis →
           </Link>
